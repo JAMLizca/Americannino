@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMERICANINO - Feed de Estilo</title>
+    <link rel="icon" type="image/png" href="img/Gemini_Generated_Image_opme40opme40opme.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>AMERICANINO</h1>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Feed</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <i class="fas fa-fire"></i>
+                    <span>Tendencias</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    <span>Comunidad</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Tienda</span>
+                </a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="notification-btn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="profile-btn">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="Perfil">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <div class="slide-content">
+                    <div class="slide-video">
+                        <video autoplay muted loop>
+                            <source src="videos/Vídeo promocional para marca de ropa. Lonely 480p.webm" type="video/mp4">
+                        </video>
+                        <div class="slide-overlay">
+                            <div class="slide-info">
+                                <h2 class="slide-title">Nueva Colección</h2>
+                                <h3 class="slide-subtitle">Urban Style 2025</h3>
+                                <p class="slide-description">Descubre las últimas tendencias en moda urbana con estilo único y calidad premium.</p>
+                                <div class="slide-actions">
+                                    <button class="btn btn-primary">Explorar Colección</button>
+                                    <button class="btn btn-secondary">Ver Lookbook</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-video">
+                        <video autoplay muted loop>
+                            <source src="videos/Ejemplo de vídeo anuncio promocional de moda y fashion para empresas para redes sociales 480p.mp4" type="video/mp4">
+                        </video>
+                        <div class="slide-overlay">
+                            <div class="slide-info">
+                                <h2 class="slide-title">Colaboración Especial</h2>
+                                <h3 class="slide-subtitle">Artista x AMERICANINO</h3>
+                                <p class="slide-description">Una colección única creada en colaboración con artistas urbanos.</p>
+                                <div class="slide-actions">
+                                    <button class="btn btn-primary">Ver Colaboración</button>
+                                    <button class="btn btn-secondary">Conoce al Artista</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&h=600&fit=crop" alt="Lanzamiento">
+                        <div class="slide-overlay">
+                            <div class="slide-info">
+                                <h2 class="slide-title">Lanzamiento Exclusivo</h2>
+                                <h3 class="slide-subtitle">Edición Limitada</h3>
+                                <p class="slide-description">Piezas únicas disponibles solo por tiempo limitado.</p>
+                                <div class="slide-actions">
+                                    <button class="btn btn-primary">Comprar Ahora</button>
+                                    <button class="btn btn-secondary">Ver Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="carousel-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Main Feed -->
+    <main class="main-feed">
+        <div class="container">
+            <div class="feed-layout">
+                <!-- Sidebar -->
+                <aside class="feed-sidebar">
+                    <!-- AI Recommendations Widget -->
+                    <div class="widget ai-recommendations">
+                        <div class="widget-header">
+                            <h3><i class="fas fa-magic"></i> Para Ti</h3>
+                            <span class="widget-badge">IA</span>
+                        </div>
+                        <div class="widget-content">
+                            <div class="recommendation-item">
+                                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=80&h=80&fit=crop" alt="Recomendación">
+                                <div class="recommendation-info">
+                                    <h4>Camiseta Básica</h4>
+                                    <p>Basado en tu estilo</p>
+                                    <span class="price">$29.99</span>
+                                </div>
+                            </div>
+                            <div class="recommendation-item">
+                                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=80&h=80&fit=crop" alt="Recomendación">
+                                <div class="recommendation-info">
+                                    <h4>Jeans Clásicos</h4>
+                                    <p>Perfecto para ti</p>
+                                    <span class="price">$49.99</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline">Ver Todas</button>
+                        </div>
+                    </div>
+
+                    <!-- Trending Styles Widget -->
+                    <div class="widget trending-styles">
+                        <div class="widget-header">
+                            <h3><i class="fas fa-fire"></i> Tendencias Actuales</h3>
+                            <span class="trending-badge">🔥</span>
+                        </div>
+                        <div class="widget-content">
+                            <div class="trending-item">
+                                <div class="trending-image">
+                                    <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=100&h=100&fit=crop" alt="Tendencia">
+                                    <div class="trending-overlay">
+                                        <span class="trending-count">2.3k</span>
+                                    </div>
+                                </div>
+                                <div class="trending-info">
+                                    <h4>Street Style</h4>
+                                    <p>+15% esta semana</p>
+                                </div>
+                            </div>
+                            <div class="trending-item">
+                                <div class="trending-image">
+                                    <img src="https://tse4.mm.bing.net/th/id/OIP.WQmvKGmA5IBa6w154X_KVAHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tendencia">
+                                    <div class="trending-overlay">
+                                        <span class="trending-count">1.8k</span>
+                                    </div>
+                                </div>
+                                <div class="trending-info">
+                                    <h4>Minimalist</h4>
+                                    <p>+8% esta semana</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Activity -->
+                    <div class="widget community-activity">
+                        <div class="widget-header">
+                            <h3><i class="fas fa-users"></i> Comunidad</h3>
+                        </div>
+                        <div class="widget-content">
+                            <div class="activity-item">
+                                <img src="https://tse3.mm.bing.net/th/id/OIP.njboHXNdyNtVsyqfkHywegHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Usuario">
+                                <div class="activity-info">
+                                    <p><strong>María</strong> compartió un look</p>
+                                    <span class="activity-time">hace 2 horas</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Usuario">
+                                <div class="activity-info">
+                                    <p><strong>Carlos</strong> compró una chaqueta</p>
+                                    <span class="activity-time">hace 2 horas</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&fit=crop&crop=face" alt="Usuario">
+                                <div class="activity-info">
+                                    <p><strong>Ana</strong> siguió una tendencia</p>
+                                    <span class="activity-time">hace 4 horas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Feed Content -->
+                <div class="feed-content">
+                    <!-- Style Posts -->
+                    <div class="style-post">
+                        <div class="post-header">
+                            <div class="post-user">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.NGk58U55W251RxBt9feY5AHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Usuario">
+                                <div class="user-info">
+                                    <h4>María González</h4>
+                                    <span>@maria_style</span>
+                                </div>
+                            </div>
+                            <div class="post-actions">
+                                <button class="follow-btn">Seguir</button>
+                                <button class="more-btn">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>✨ Nuevo look con la colección Urban Style de @americanino los mejores looks ✨</p>
+                            <div class="post-images">
+                                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=500&fit=crop" alt="Look">
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">#UrbanStyle</span>
+                                <span class="tag">#Fashion</span>
+                                <span class="tag">#Americanino</span>
+                            </div>
+                        </div>
+                        <div class="post-footer">
+                            <div class="post-stats">
+                                <button class="like-btn">
+                                    <i class="far fa-heart"></i>
+                                    <span>245</span>
+                                </button>
+                                <button class="comment-btn">
+                                    <i class="far fa-comment"></i>
+                                    <span>32</span>
+                                </button>
+                                <button class="share-btn">
+                                    <i class="far fa-share"></i>
+                                    <span>18</span>
+                                </button>
+                                <button class="save-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                            <div class="post-products">
+                                <div class="product-tag">
+                                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=60&h=60&fit=crop" alt="Producto">
+                                    <div class="product-info">
+                                        <h5>Camiseta Básica</h5>
+                                        <span>$29.99</span>
+                                    </div>
+                                </div>
+                                <div class="product-tag">
+                                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=60&h=60&fit=crop" alt="Producto">
+                                    <div class="product-info">
+                                        <h5>Jeans Clásicos</h5>
+                                        <span>$49.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Brand Story Post -->
+                    <div class="style-post brand-story">
+                        <div class="post-header">
+                            <div class="post-user">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face" alt="AMERICANINO">
+                                <div class="user-info">
+                                    <h4>AMERICANINO</h4>
+                                    <span>@americanino_official</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>🎨 Detrás de escena: Conoce el proceso creativo de nuestra nueva colección</p>
+                            <div class="post-images">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.eQ0KTQ_6aHvpB-UmwuMDiwHaHa?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Behind the scenes">
+                            </div>
+                        </div>
+                        <div class="post-footer">
+                            <div class="post-stats">
+                                <button class="like-btn">
+                                    <i class="far fa-heart"></i>
+                                    <span>1.2k</span>
+                                </button>
+                                <button class="comment-btn">
+                                    <i class="far fa-comment"></i>
+                                    <span>89</span>
+                                </button>
+                                <button class="share-btn">
+                                    <i class="far fa-share"></i>
+                                    <span>156</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Look Post -->
+                    <div class="style-post">
+                        <div class="post-header">
+                            <div class="post-user">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="Usuario">
+                                <div class="user-info">
+                                    <h4>Carlos Ruiz</h4>
+                                    <span>@carlos_urban</span>
+                                </div>
+                            </div>
+                            <div class="post-actions">
+                                <button class="follow-btn">Seguir</button>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>🔥 Este look está arrasando en la comunidad. ¿Qué opinan?</p>
+                            <div class="post-images">
+                                <img src="https://i.pinimg.com/originals/e6/96/28/e69628d987f4d2bbcaf905937493f61b.jpg" alt="Look">
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">#Trending</span>
+                                <span class="tag">#Community</span>
+                            </div>
+                        </div>
+                        <div class="post-footer">
+                            <div class="post-stats">
+                                <button class="like-btn">
+                                    <i class="far fa-heart"></i>
+                                    <span>892</span>
+                                </button>
+                                <button class="comment-btn">
+                                    <i class="far fa-comment"></i>
+                                    <span>67</span>
+                                </button>
+                                <button class="share-btn">
+                                    <i class="far fa-share"></i>
+                                    <span>34</span>
+                                </button>
+                                <button class="save-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                            <div class="post-products">
+                                <div class="product-tag">
+                                    <img src="https://media.falabella.com/falabellaCL/136619972_01/width=240,height=240,quality=70,format=webp,fit=pad" alt="Producto">
+                                    <div class="product-info">
+                                        <h5>Zapatillas Urbanas</h5>
+                                        <span>$89.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Quick Actions Bar -->
+    <div class="quick-actions">
+        <button class="quick-action-btn">
+            <i class="fas fa-plus"></i>
+            <span>Crear</span>
+        </button>
+        <button class="quick-action-btn">
+            <i class="fas fa-camera"></i>
+            <span>Foto</span>
+        </button>
+        <button class="quick-action-btn">
+            <i class="fas fa-search"></i>
+            <span>Buscar</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
